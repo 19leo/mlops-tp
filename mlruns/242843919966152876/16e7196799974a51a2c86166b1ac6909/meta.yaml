@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/anthime/mlops-tp/mlruns/242843919966152876/16e7196799974a51a2c86166b1ac6909/artifacts
+end_time: 1762962085022
+entry_point_name: ''
+experiment_id: '242843919966152876'
+lifecycle_stage: active
+run_id: 16e7196799974a51a2c86166b1ac6909
+run_name: NaiveBayes
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762962078410
+status: 4
+tags: []
+user_id: anthime

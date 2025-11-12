@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/anthime/mlops-tp/mlruns/242843919966152876/models/m-8c0ef82680004c1e9e2af755367e9234/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-8c0ef82680004c1e9e2af755367e9234
+model_size_bytes: 324863
+model_uuid: m-8c0ef82680004c1e9e2af755367e9234
+prompts: null
+run_id: 39740a13a34340ccac218ac92913b6ba
+utc_time_created: '2025-10-15 16:09:26.868105'

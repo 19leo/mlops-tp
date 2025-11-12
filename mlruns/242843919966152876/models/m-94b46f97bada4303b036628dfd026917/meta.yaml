@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/anthime/mlops-tp/mlruns/242843919966152876/models/m-94b46f97bada4303b036628dfd026917/artifacts
+creation_timestamp: 1760544549218
+experiment_id: '242843919966152876'
+last_updated_timestamp: 1760544564677
+model_id: m-94b46f97bada4303b036628dfd026917
+model_type: null
+name: LogisticRegression_pipeline
+source_run_id: fecd5bfdcc164a7eb0276647b2f3a824
+status: 2
+status_message: null

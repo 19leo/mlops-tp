@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/anthime/mlops-tp/mlruns/242843919966152876/996f9622ae134baba7ee47991f61824e/artifacts
+end_time: 1760518660041
+entry_point_name: ''
+experiment_id: '242843919966152876'
+lifecycle_stage: active
+run_id: 996f9622ae134baba7ee47991f61824e
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760518647313
+status: 3
+tags: []
+user_id: anthime

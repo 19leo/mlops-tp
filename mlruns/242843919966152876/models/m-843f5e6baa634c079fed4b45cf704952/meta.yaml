@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/anthime/mlops-tp/mlruns/242843919966152876/models/m-843f5e6baa634c079fed4b45cf704952/artifacts
+creation_timestamp: 1760520589142
+experiment_id: '242843919966152876'
+last_updated_timestamp: 1760520592723
+model_id: m-843f5e6baa634c079fed4b45cf704952
+model_type: null
+name: NaiveBayes_pipeline
+source_run_id: 454126a7dba04df8a39ed0230dc59421
+status: 2
+status_message: null
